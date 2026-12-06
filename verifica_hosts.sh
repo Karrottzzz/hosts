@@ -1,5 +1,5 @@
 #!/bin/bash
-
+echo "Script modificat de andrr4"
 # verifica_ip <nume> <ip> <server_dns>
 # Intoarce 0 daca IP-ul apartine lui <nume> conform serverului DNS dat,
 # altfel afiseaza mesajul de eroare si intoarce 1.
